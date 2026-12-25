@@ -1,4 +1,7 @@
-![Парящий ASCII-глаз с нимбом](./eye.gif)
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./eye.png">
+  <img src="./eye.gif" alt="Парящий ASCII-глаз с нимбом">
+</picture>
 
 ## I know I know I know I know I know 
 
