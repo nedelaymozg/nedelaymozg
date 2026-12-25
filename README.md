@@ -1,5 +1,6 @@
 ![Парящий ASCII-глаз с нимбом](./eye.gif)
 
-## look for cash shit
+## I know I know I know I know I know 
 
-dont disturb me
+work hard play hard 
+pay more fuck more
