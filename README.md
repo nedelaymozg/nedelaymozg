@@ -5,5 +5,4 @@
 
 ## I know I know I know I know I know 
 
-work hard play hard 
-pay more fuck more
+work hard play hard<br>pay more fuck more
