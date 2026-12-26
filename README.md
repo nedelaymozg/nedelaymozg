@@ -4,14 +4,11 @@
     <source media="(prefers-reduced-motion: reduce)" srcset="./banner-dark.png">
     <source media="(prefers-color-scheme: light)" srcset="./banner-light.gif">
     <source media="(prefers-color-scheme: dark)" srcset="./banner.gif">
-    <img src="./banner.gif" alt="nedelaymozg" width="100%">
-  </picture>
-</p>
-
-<picture>
+    <img src="./banner.gif" alt="nedelaymozg" width="100%" align="top"></picture><picture>
   <source media="(prefers-color-scheme: light) and (prefers-reduced-motion: reduce)" srcset="./eye-light.png">
   <source media="(prefers-reduced-motion: reduce)" srcset="./eye.png">
   <source media="(prefers-color-scheme: light)" srcset="./eye-light.gif">
   <source media="(prefers-color-scheme: dark)" srcset="./eye.gif">
-  <img src="./eye.gif" alt="ASCII-анимация. Сиба-ину играет с мешком денег в поле под звёздным небом и планетой-глазом.">
+  <img src="./eye.gif" alt="ASCII-анимация. Сиба-ину играет с мешком денег в поле под звёздным небом и планетой-глазом." width="100%" align="top">
 </picture>
+</p>
